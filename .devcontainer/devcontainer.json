@@ -1,0 +1,22 @@
+{
+  "name": "FIH Demo 29.3.27-ollama.1",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [
+    8458
+  ],
+  "portsAttributes": {
+    "8458": {
+      "label": "FIH Demo Ollama",
+      "onAutoForward": "notify",
+      "protocol": "http"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+  "postStartCommand": "bash start-demo.sh",
+  "remoteUser": "vscode"
+}
